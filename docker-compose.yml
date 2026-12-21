@@ -1,6 +1,6 @@
 services:
  server:
-  build: .
+  image: ghcr.io/finex7070/kimai-caldav-bridge:latest
   container_name: kimai-caldav-bridge
   restart: always
   environment:
@@ -21,7 +21,7 @@ services:
   ports:
    - "8080:8080"
   healthcheck:
-   test: ["CMD-SHELL", "curl -f http://localhost:8080/healthz || exit 1"]
+   test: ["CMD-SHELL", "wget -qO- http://127.0.0.1:8080/healthz >/dev/null || exit 1"]
    interval: 30s
    timeout: 5s
    retries: 3

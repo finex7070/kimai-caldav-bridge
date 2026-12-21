@@ -1,0 +1,9 @@
+.git
+.github
+.gitignore
+.gitattributes
+.env
+*.md
+LICENSE
+docker-compose*.yml
+**/__pycache__

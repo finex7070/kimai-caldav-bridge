@@ -16,14 +16,18 @@ Created by Jan Hüls "finex7070" StickyStoneStudio GmbH 🚀
 
 ## Getting Started
 
-### 1. Clone and Deploy
+### 1. Deploy
+
+The image `ghcr.io/finex7070/kimai-caldav-bridge:<version>` is built by GitHub Actions for every tag
+`vX.Y.Z` (`.github/workflows/ci.yml`, also tagged `latest`).
 
 ```bash
-git clone https://github.com/finex7070/kimai-caldav-bridge.git
-cd kimai-caldav-bridge
+curl -O https://raw.githubusercontent.com/finex7070/kimai-caldav-bridge/main/docker-compose.yml
 # Edit the docker-compose.yml file
 docker compose up -d
 ```
+
+Local build: `docker build -t kimai-caldav-bridge .`
 
 ---
 
